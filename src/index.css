@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family:"Roboto", sans-serif ;
+}
+
+body{
+    background:linear-gradient(45deg,rgb(248, 206, 206),rgb(197, 197, 247));
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.weather{
+    background: linear-gradient(45deg,rgb(170, 170, 230),rgb(238, 182, 182));
+    padding: 20px;
+    border: 1px solid rgb(212, 204, 204);
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+}
+.search{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.searchBar{
+    height: 50px;
+    padding: 8px;
+    outline: none;
+    border: none;
+    width: auto;
+    border-radius: 32px;
+    margin: 10px;
+    min-width: 200px;
+}
+.searchIcon{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+
+    border: none;
+    cursor: pointer;
+}
+.weatherReport{
+    text-align: center;
+}
+.weather-icon {
+  width: 150px;
+}
+.city{
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+.temperature{
+    font-size: xx-large;
+    margin-bottom: 20px;
+}
+.values{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.wind,.humidity{
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    img{
+        width: 50px;
+    }
+}
